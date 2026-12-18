@@ -16,25 +16,25 @@
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .flight { animation: launch 4s linear infinite }
+      .flight { animation: launch 8s linear infinite }
       @keyframes launch {
-        0% { transform:translate(-11.00px,16.00px) }
-        6% { transform:translate(-9.17px,11.11px) }
-        12% { transform:translate(-7.33px,7.11px) }
-        18% { transform:translate(-5.50px,4.00px) }
-        24% { transform:translate(-3.67px,1.78px) }
-        30% { transform:translate(-1.83px,0.44px) }
-        36% { transform:translate(0.00px,0.00px) }
-        42% { transform:translate(1.83px,0.44px) }
-        48% { transform:translate(3.67px,1.78px) }
-        54% { transform:translate(5.50px,4.00px) }
-        60% { transform:translate(7.33px,7.11px) }
-        66% { transform:translate(9.17px,11.11px) }
-        72% { transform:translate(11.00px,16.00px) }
-        76% { transform:translate(11px,16px); opacity:1 }
-        83% { transform:translate(11px,16px); opacity:0 }
-        84% { transform:translate(-11px,16px); opacity:0 }
-        92%,100% { transform:translate(-11px,16px); opacity:1 }
+        0%, 33.0% { transform:translate(-11.00px,16.00px) }
+        35.4% { transform:translate(-9.17px,11.11px) }
+        37.8% { transform:translate(-7.33px,7.11px) }
+        40.2% { transform:translate(-5.50px,4.00px) }
+        42.6% { transform:translate(-3.67px,1.78px) }
+        45.0% { transform:translate(-1.83px,0.44px) }
+        47.4% { transform:translate(0.00px,0.00px) }
+        49.8% { transform:translate(1.83px,0.44px) }
+        52.2% { transform:translate(3.67px,1.78px) }
+        54.6% { transform:translate(5.50px,4.00px) }
+        57.0% { transform:translate(7.33px,7.11px) }
+        59.4% { transform:translate(9.17px,11.11px) }
+        61.8% { transform:translate(11.00px,16.00px) }
+        63.4% { transform:translate(11px,16px); opacity:1 }
+        66.2% { transform:translate(11px,16px); opacity:0 }
+        66.6% { transform:translate(-11px,16px); opacity:0 }
+        69.8%,100% { transform:translate(-11px,16px); opacity:1 }
       }
     }
   </style>

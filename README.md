@@ -1,11 +1,13 @@
 <picture>
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: no-preference)" srcset="./profile/motion/intro-dark.svg">
+  <source media="(prefers-reduced-motion: no-preference)" srcset="./profile/motion/intro-light.svg">
   <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./profile/mobile-dark.webp">
   <source media="(max-width: 640px)" srcset="./profile/mobile-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="./profile/intro-dark.webp">
   <img width="100%" src="./profile/intro-light.webp" alt="Fahmi Aufa — I study Informatics at Telkom University.">
 </picture>
 
-<p align="center"><a href="https://flavos-dusky.vercel.app/"><picture><source media="(max-width: 640px)" srcset="./profile/flavos-small.webp"><img width="49%" src="./profile/flavos-cover.webp" alt="Flavos — Browse my posters and album covers"></picture></a><img src="./profile/gap.svg" width="2%" alt=""><a href="https://otherflavos.vercel.app/"><picture><source media="(max-width: 640px)" srcset="./profile/otherflavos-small.webp"><img width="49%" src="./profile/otherflavos-cover.webp" alt="Otherflavos — Play Untangle, Conduit and Shift"></picture></a></p>
+<p align="center"><a href="https://flavos-dusky.vercel.app/"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./profile/motion/flavos.svg"><source media="(max-width: 640px)" srcset="./profile/flavos-small.webp"><img width="49%" src="./profile/flavos-cover.webp" alt="Flavos — Browse my posters and album covers"></picture></a><img src="./profile/gap.svg" width="2%" alt=""><a href="https://otherflavos.vercel.app/"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="./profile/motion/otherflavos.svg"><source media="(max-width: 640px)" srcset="./profile/otherflavos-small.webp"><img width="49%" src="./profile/otherflavos-cover.webp" alt="Otherflavos — Play Untangle, Conduit and Shift"></picture></a></p>
 
 ### Software
 

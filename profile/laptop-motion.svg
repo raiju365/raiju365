@@ -15,10 +15,10 @@
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .pulse { animation: scan 3.8s linear infinite }
+      .pulse { animation: scan 8s linear infinite }
       @keyframes scan {
-        0%, 10% { transform:translateX(-21px) }
-        65%, 100% { transform:translateX(22px) }
+        0%, 6% { transform:translateX(-21px) }
+        26%, 100% { transform:translateX(22px) }
       }
     }
   </style>

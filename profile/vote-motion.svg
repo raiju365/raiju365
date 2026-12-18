@@ -13,13 +13,13 @@
   </defs>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .paper { animation: cast 4.8s ease-in-out infinite }
+      .paper { animation: cast 8s ease-in-out infinite }
       @keyframes cast {
-        0%, 45%, 100% { transform:translateY(0); opacity:1 }
-        64%, 70% { transform:translateY(15px); opacity:1 }
-        71% { transform:translateY(15px); opacity:0 }
-        72% { transform:translateY(-4px); opacity:0 }
-        88% { transform:translateY(0); opacity:1 }
+        0%, 75%, 100% { transform:translateY(0); opacity:1 }
+        85%, 88% { transform:translateY(15px); opacity:1 }
+        89% { transform:translateY(15px); opacity:0 }
+        90% { transform:translateY(-4px); opacity:0 }
+        98% { transform:translateY(0); opacity:1 }
       }
     }
   </style>
