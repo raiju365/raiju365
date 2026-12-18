@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 136" width="840" height="136" role="img" aria-labelledby="title">
+  <title id="title">Fahmi Aufa</title>
+  <style>
+    .name { stroke: #18202a }
+    .arc { color: #1461cd }
+    @media (prefers-color-scheme: dark) {
+      .name { stroke: #f0f6fc }
+      .arc { color: #65baff }
+    }
+  </style>
+  <g class="name" fill="none" stroke-width="8" transform="translate(6 32)">
+    <path d="M0 72V5H43 M0 35H35"/>
+    <path id="a" d="M50 34C53 17 86 17 86 36V72 M86 39C86 47 49 39 49 58C49 77 80 74 86 57"/>
+    <path d="M103 72V1 M103 44C103 18 138 14 138 39V72"/>
+    <path d="M155 72V23 M155 42C155 18 187 15 187 39V72 M187 42C187 18 219 15 219 39V72"/>
+    <path d="M236 72V23 M236 11V2"/>
+    <path d="M274 72L299 5H305L330 72 M282 51H322"/>
+    <path d="M341 23V55C341 79 376 76 376 51 M376 23V72"/>
+    <path d="M397 72V19Q397 2 416 6 M386 27H414"/>
+    <use xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="#a" x="374"/>
+  </g>
+  <g class="arc" fill="none" stroke="currentColor" stroke-width="2">
+    <path d="M550 104H833" opacity=".32"/>
+    <path d="M553 104Q630 -72 707 104 M553 104Q690 29 827 104" stroke-dasharray="3 5" opacity=".65"/>
+    <path d="M553 104Q674 -39 795 104"/>
+    <circle cx="674" cy="32.5" r="8" fill="currentColor"/>
+    <circle cx="553" cy="104" r="4" fill="currentColor"/>
+  </g>
+</svg>
