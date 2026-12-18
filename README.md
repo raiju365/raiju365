@@ -9,11 +9,11 @@
 
 ### Software
 
-<img src="./profile/laptop.svg" width="20" align="middle" alt=""> &nbsp; **[CheckMyLaptop](https://github.com/raiju365/CheckMyLaptop)** &nbsp; Windows diagnostics. [Panduan ID](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="./profile/laptop-motion.svg"><img src="./profile/laptop.svg" width="26" height="26" align="middle" alt=""></picture> &nbsp; **[CheckMyLaptop](https://github.com/raiju365/CheckMyLaptop)** &nbsp; Windows diagnostics. [Panduan ID](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
 
-<img src="./profile/physics.svg" width="20" align="middle" alt=""> &nbsp; **[Tetha](https://github.com/raiju365/tetha)** &nbsp; Simulate projectile motion.
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="./profile/physics-motion.svg"><img src="./profile/physics.svg" width="26" height="26" align="middle" alt=""></picture> &nbsp; **[Tetha](https://github.com/raiju365/tetha)** &nbsp; Simulate projectile motion.
 
-<img src="./profile/vote.svg" width="20" align="middle" alt=""> &nbsp; **[Class Leader Voting](https://github.com/raiju365/class-leader-voting-dapp)** &nbsp; Voting on Stellar with Rust.
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="./profile/vote-motion.svg"><img src="./profile/vote.svg" width="26" height="26" align="middle" alt=""></picture> &nbsp; **[Class Leader Voting](https://github.com/raiju365/class-leader-voting-dapp)** &nbsp; Voting on Stellar with Rust.
 
 ---
 

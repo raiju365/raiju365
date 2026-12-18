@@ -1,1 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#ed642e" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="16" height="13" rx="1.5"/><path d="M2 20h20M7 11h2l2-3 2 6 2-3h2"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Laptop diagnostics</title>
+  <defs>
+    <linearGradient id="silver" x2="0.85" y2="0.55">
+      <stop stop-color="#fff"/>
+      <stop offset=".31" stop-color="#d5dbe2"/>
+      <stop offset=".54" stop-color="#919ba7"/>
+      <stop offset=".83" stop-color="#f9fcff"/>
+      <stop offset="1" stop-color="#bbc3cc"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="0" y2="1">
+      <stop stop-color="#4e5864"/><stop offset="1" stop-color="#11151c"/>
+    </linearGradient>
+    <clipPath id="display"><rect x="6" y="7" width="20" height="14" rx="1"/></clipPath>
+  </defs>
+  <rect x="3" y="4.5" width="26" height="19.5" rx="2.6" fill="url(#silver)" stroke="#818b99" stroke-width=".7"/>
+  <rect x="5" y="6.5" width="22" height="15" rx="1.1" fill="url(#screen)" stroke="#232934"/>
+  <g clip-path="url(#display)">
+    <path d="M6 15h5l2-5 4 8 2.4-5 1.6 2h5" fill="none" stroke="white" stroke-width="1.85" stroke-linejoin="round"/>
+  </g>
+  <path d="M3 24h26l2 1v1q0 1.7-3 1.7H4q-3 0-3-1.7v-1z" fill="url(#silver)" stroke="#6c7681" stroke-width=".8"/>
+  <path d="M2 24.8h28" stroke="#fff"/>
+  <path d="M12 24h8l-1 1.4h-6z" fill="#59626f"/>
+</svg>
