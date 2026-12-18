@@ -1,40 +1,20 @@
-![Fahmi Aufa](./trajectory.svg)
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./profile/mobile-dark.webp">
+  <source media="(max-width: 640px)" srcset="./profile/mobile-light.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/intro-dark.webp">
+  <img width="100%" src="./profile/intro-light.webp" alt="Fahmi Aufa — I study Informatics at Telkom University.">
+</picture>
 
-I study Informatics at Telkom University. I build Windows tools and experiment with physics and interaction design in the browser.
+<p align="center"><a href="https://flavos-dusky.vercel.app/"><picture><source media="(max-width: 640px)" srcset="./profile/flavos-small.webp"><img width="49%" src="./profile/flavos-cover.webp" alt="Flavos — Browse my posters and album covers"></picture></a><img src="./profile/gap.svg" width="2%" alt=""><a href="https://otherflavos.vercel.app/"><picture><source media="(max-width: 640px)" srcset="./profile/otherflavos-small.webp"><img width="49%" src="./profile/otherflavos-cover.webp" alt="Otherflavos — Play Untangle, Conduit and Shift"></picture></a></p>
 
-### Selected projects
+### Software
 
-**[CheckMyLaptop](https://github.com/raiju365/CheckMyLaptop)** · Python & Go  
-Check battery health, storage, and drivers locally on Windows and see what to investigate first.
+<img src="./profile/laptop.svg" width="20" align="middle" alt=""> &nbsp; **[CheckMyLaptop](https://github.com/raiju365/CheckMyLaptop)** &nbsp; Windows diagnostics. [Panduan ID](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
 
-**[Tetha](https://github.com/raiju365/tetha)** · Browser simulation  
-Compare projectile paths at different launch angles and export motion and energy data as CSV.
+<img src="./profile/physics.svg" width="20" align="middle" alt=""> &nbsp; **[Tetha](https://github.com/raiju365/tetha)** &nbsp; Simulate projectile motion.
 
-**[Class Leader Voting](https://github.com/raiju365/class-leader-voting-dapp)** · Rust & Soroban  
-Register candidates, cast votes, and tally a class election on Stellar.
-
-<details>
-<summary>CheckMyLaptop demo &amp; Indonesian guide</summary>
-
-[Panduan Bahasa Indonesia](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
-
-Run `python -m checkmylaptop --demo --cli` to try it with sample data.
-
-> **Storage needs attention**  
-> Disk 0 (Demo SSD). Windows health: Warning.  
-> Device reports 4 uncorrected read/write errors in total.
->
-> **Next step**  
-> Back up important files, then run the manufacturer's storage diagnostic.
-
-</details>
-
-### Interactive portfolios
-
-**[FLAVOS](https://flavos-dusky.vercel.app/)** · Browse my design work in an orbiting gallery alongside classical paintings. [Source](https://github.com/raiju365/flavos)
-
-**[Otherflavos](https://otherflavos.vercel.app/)** · Solve three puzzles with wires, pipes, and tiles to explore my portfolio. [Source](https://github.com/raiju365/otherflavos)
+<img src="./profile/vote.svg" width="20" align="middle" alt=""> &nbsp; **[Class Leader Voting](https://github.com/raiju365/class-leader-voting-dapp)** &nbsp; Voting on Stellar with Rust.
 
 ---
 
-[All repositories →](https://github.com/raiju365?tab=repositories)
+**Code** &nbsp; [Flavos](https://github.com/raiju365/flavos) · [Otherflavos](https://github.com/raiju365/otherflavos) · [All repos →](https://github.com/raiju365?tab=repositories)
