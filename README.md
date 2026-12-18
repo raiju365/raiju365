@@ -1,14 +1,22 @@
-![Fahmi Aufa](./fahmi-aufa.svg)
+![Fahmi Aufa](./trajectory.svg)
 
-I study Informatics at Telkom University and build tools for Windows and the web. I use my [portfolio](https://flavos-dusky.vercel.app/) to explore how typography and motion guide people through a page.
+I study Informatics at Telkom University. I build Windows tools and experiment with physics and interaction design in the browser.
 
-## Selected projects
+### Selected projects
 
-**[CheckMyLaptop](https://github.com/raiju365/CheckMyLaptop)**  
-A Windows diagnostic tool built with Python and Go. It checks battery health, storage, drivers, and performance locally, then recommends what to investigate first. [Panduan Bahasa Indonesia](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
+**[CheckMyLaptop](https://github.com/raiju365/CheckMyLaptop)** · Python & Go  
+Check battery health, storage, and drivers locally on Windows and see what to investigate first.
+
+**[Tetha](https://github.com/raiju365/tetha)** · Browser simulation  
+Compare projectile paths at different launch angles and export motion and energy data as CSV.
+
+**[Class Leader Voting](https://github.com/raiju365/class-leader-voting-dapp)** · Rust & Soroban  
+Register candidates, cast votes, and tally a class election on Stellar.
 
 <details>
-<summary>Sample diagnostic report</summary>
+<summary>CheckMyLaptop demo &amp; Indonesian guide</summary>
+
+[Panduan Bahasa Indonesia](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
 
 Run `python -m checkmylaptop --demo --cli` to try it with sample data.
 
@@ -21,16 +29,12 @@ Run `python -m checkmylaptop --demo --cli` to try it with sample data.
 
 </details>
 
-**[Tetha](https://github.com/raiju365/tetha)**  
-A browser physics lab for comparing launch angles and exporting motion and energy data as CSV.
+### Interactive portfolios
 
-**[Class Leader Voting DApp](https://github.com/raiju365/class-leader-voting-dapp)**  
-A Soroban smart contract written in Rust that registers candidates, records votes, and tallies results on Stellar.
+**[FLAVOS](https://flavos-dusky.vercel.app/)** · Browse my design work in an orbiting gallery alongside classical paintings. [Source](https://github.com/raiju365/flavos)
 
-## Web portfolios
+**[Otherflavos](https://otherflavos.vercel.app/)** · Solve three puzzles with wires, pipes, and tiles to explore my portfolio. [Source](https://github.com/raiju365/otherflavos)
 
-**[FLAVOS](https://flavos-dusky.vercel.app/)** pairs classical paintings with an orbital gallery of my design work. [Source code](https://github.com/raiju365/flavos)
+---
 
-**[Otherflavos](https://otherflavos.vercel.app/)** is a playable portfolio with three puzzles built around wires, pipes, and tiles. [Source code](https://github.com/raiju365/otherflavos)
-
-[All repositories](https://github.com/raiju365?tab=repositories)
+[All repositories →](https://github.com/raiju365?tab=repositories)
