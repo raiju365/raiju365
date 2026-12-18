@@ -1,23 +1,36 @@
-# Fahmi Aufa
+![Fahmi Aufa](./fahmi-aufa.svg)
 
-Informatics student at Telkom University. I build web projects and explore how typography, motion, and interaction shape an interface.
+I study Informatics at Telkom University and build tools for Windows and the web. I use my [portfolio](https://flavos-dusky.vercel.app/) to explore how typography and motion guide people through a page.
 
-## CheckMyLaptop
+## Selected projects
 
-Windows laptop diagnostics for battery, storage, drivers, and performance. Scans run locally and explain what to check first. Built with Python and Go.
+**[CheckMyLaptop](https://github.com/raiju365/CheckMyLaptop)**  
+A Windows diagnostic tool built with Python and Go. It checks battery health, storage, drivers, and performance locally, then recommends what to investigate first. [Panduan Bahasa Indonesia](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
 
-**[View repository](https://github.com/raiju365/CheckMyLaptop)** · [Panduan Bahasa Indonesia](https://github.com/raiju365/CheckMyLaptop/blob/main/docs/panduan-id.md)
+<details>
+<summary>Sample diagnostic report</summary>
 
-Demo output from `python -m checkmylaptop --demo --cli`.
+Run `python -m checkmylaptop --demo --cli` to try it with sample data.
 
-> **Storage needs attention**<br>Disk 0 (Demo SSD). Windows health: Warning.<br>Device reports 4 uncorrected read/write errors in total.
+> **Storage needs attention**  
+> Disk 0 (Demo SSD). Windows health: Warning.  
+> Device reports 4 uncorrected read/write errors in total.
 >
-> **Next step**<br>Back up important files, then run the manufacturer's storage diagnostic.
+> **Next step**  
+> Back up important files, then run the manufacturer's storage diagnostic.
 
-## Other work
+</details>
 
-- **[Otherflavos](https://otherflavos.vercel.app/)** · [Source](https://github.com/raiju365/otherflavos)<br>An interactive portfolio with a project gallery, switchable themes, and three browser puzzles.
-- **[FLAVOS](https://flavos-dusky.vercel.app/)** · [Source](https://github.com/raiju365/flavos)<br>An editorial portfolio that pairs classical artwork with an orbital project gallery.
-- **[Class Leader Voting DApp](https://github.com/raiju365/class-leader-voting-dapp)**<br>A Rust smart contract on Stellar that registers candidates, records votes, and returns vote totals using Soroban.
+**[Tetha](https://github.com/raiju365/tetha)**  
+A browser physics lab for comparing launch angles and exporting motion and energy data as CSV.
+
+**[Class Leader Voting DApp](https://github.com/raiju365/class-leader-voting-dapp)**  
+A Soroban smart contract written in Rust that registers candidates, records votes, and tallies results on Stellar.
+
+## Web portfolios
+
+**[FLAVOS](https://flavos-dusky.vercel.app/)** pairs classical paintings with an orbital gallery of my design work. [Source code](https://github.com/raiju365/flavos)
+
+**[Otherflavos](https://otherflavos.vercel.app/)** is a playable portfolio with three puzzles built around wires, pipes, and tiles. [Source code](https://github.com/raiju365/otherflavos)
 
 [All repositories](https://github.com/raiju365?tab=repositories)
